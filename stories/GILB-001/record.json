@@ -16,11 +16,11 @@
     "next_action": "Publish on the chosen platforms, then record each post URL and date (posts) before marking Published.",
     "blocker": "No production blocker. Publication checks remain open; do not mark Published before posting.",
     "video_url": "",
-    "production_status": "Completed — owner approved",
+    "production_status": "Completed — premium version owner approved 2026-12-18",
     "production_completed_on": "2026-11-09",
     "creative_benchmark": "GILB-001 benchmark RC1 (owner approved)",
-    "final_master_file": "stories/GILB-001/production/final/GILB001_Hearts_of_Oak_Final.mp4",
-    "final_master_sha256": "fe3bc8ae4f2671d22d96c04ff7ad9eefffa11d92dfb61af78803c98621c801a4"
+    "final_master_file": "stories/GILB-001/production/premium_v3/GILB001_Hearts_of_Oak_Premium.mp4",
+    "final_master_sha256": "888935818501fa3b57bed61f777e9b2e86b1880e26447c071161ecbfe706357c"
   },
   "datasets": [
     {
@@ -401,7 +401,7 @@
       "owner": "GilB",
       "updated_on": "2026-11-25",
       "quality_review": "Owner-approved production (2026-11-09); claims approved 2026-11-25",
-      "notes": "Do not re-encode the archived master."
+      "notes": "Do not re-encode the archived master. Superseded as the release version by AS-058 on 2026-12-18; kept as the archived first edition."
     },
     {
       "id": "AS-057",
@@ -413,7 +413,43 @@
       "owner": "GilB",
       "updated_on": "2026-11-25",
       "quality_review": "Text is the approved script; timing from speech recognition",
+      "notes": "Upload as the platform caption file. Belongs to the first edition; use AS-059 with the premium version."
+    },
+    {
+      "id": "AS-058",
+      "name": "Final master video (premium 3D version)",
+      "path": "stories/GILB-001/production/premium_v3/GILB001_Hearts_of_Oak_Premium.mp4",
+      "status": "Final master: 1080x1920, 30 fps, 99.6 s, H.264/AAC 48 kHz stereo, -14.0 LUFS integrated, -1.7 dBFS peak. SHA-256 888935818501fa3b57bed61f777e9b2e86b1880e26447c071161ecbfe706357c.",
+      "asset_type": "Final video",
+      "version": "Premium v3",
+      "owner": "GilB",
+      "updated_on": "2026-12-18",
+      "quality_review": "Voice and music approved by GilB 2026-12-18; same approved script and verified claims as the first edition. Phone playback check still open (ISS-003).",
+      "notes": "Replaces AS-056 for release. Do not re-encode the archived master."
+    },
+    {
+      "id": "AS-059",
+      "name": "English captions for the premium version (SRT)",
+      "path": "stories/GILB-001/production/premium_v3/GILB001_Hearts_of_Oak_Premium.srt",
+      "status": "45 cues in approved script wording, timed from speech-recognition word timestamps.",
+      "asset_type": "Captions",
+      "version": "v1",
+      "owner": "GilB",
+      "updated_on": "2026-12-18",
+      "quality_review": "No overlaps; text is the approved script",
       "notes": "Upload as the platform caption file."
+    },
+    {
+      "id": "AS-060",
+      "name": "Editable premium project (Remotion 3D scenes, timing, score and effects code)",
+      "path": "stories/GILB-001/production/premium_v3/source/README.md",
+      "status": "Archived in Git, except the isolated voice recording",
+      "asset_type": "Animation source",
+      "version": "v1",
+      "owner": "GilB",
+      "updated_on": "2026-12-18",
+      "quality_review": "Rebuilds the picture and the soundtrack",
+      "notes": "source/audio/voice_44k.wav is kept on GilB's computer only, because this repository is public."
     }
   ],
   "posts": [],
@@ -451,8 +487,8 @@
       "opened_on": "2026-11-09",
       "due": "",
       "status": "Open",
-      "resolution": "2026-11-25 progress: match data verified and claims approved; captions created; loudness measured (-14.0 LUFS). Still open: provenance/licence record for the background music and sound effects, and a phone playback check (legibility, safe areas).",
-      "next_action": "GilB to record where the music and sound effects came from and their licence, and to watch the final on a phone; then close."
+      "resolution": "2026-11-25 progress: match data verified and claims approved; captions created; loudness measured (-14.0 LUFS). Still open: provenance/licence record for the background music and sound effects, and a phone playback check (legibility, safe areas). 2026-12-18: the premium version uses only music and sound effects synthesised in code for this video (source/audio/make_audio.py), with no samples or third-party audio, so the music-rights item is settled. Still open: phone playback check of the premium version.",
+      "next_action": "GilB to confirm the premium video looks and reads well on a phone; then close."
     },
     {
       "id": "ISS-004",
@@ -462,9 +498,9 @@
       "owner": "GilB",
       "opened_on": "2026-11-09",
       "due": "",
-      "status": "Open",
-      "resolution": "2026-11-25 note: the editable renderer for the v2 animation is in production/full_animation_v2/source/render.py. The final (99.6 s, narrated) was retimed from it; the retimed project and audio session are not in the repository.",
-      "next_action": "Add Claude code/project/assets to private versioned storage and link the canonical folder."
+      "status": "Resolved",
+      "resolution": "2026-11-25 note: the editable renderer for the v2 animation is in production/full_animation_v2/source/render.py. The final (99.6 s, narrated) was retimed from it; the retimed project and audio session are not in the repository. 2026-12-18: resolved for the release version; the full editable project of the premium video is in stories/GILB-001/production/premium_v3/source (isolated voice file kept locally).",
+      "next_action": ""
     },
     {
       "id": "ISS-005",
